@@ -1,7 +1,7 @@
 {
   "meta": {
-    "name": "Fushi 精选漫画",
-    "shortName": "精选漫画",
+    "name": "自用漫画源",
+    "shortName": "漫画源",
     "website": "https://github.com/keiyoushi/extensions",
     "signingKeyFingerprint": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2"
   }
